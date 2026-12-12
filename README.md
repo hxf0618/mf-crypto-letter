@@ -14,4 +14,6 @@ python3 main.py
 
 ---
 
+Design note: shame first, steps second — the letter refuses blame before it asks for any action, because a friend who feels judged stops reading before the useful part.
+
 <sub>Entered on [make.fun](https://make.fun/?ref=rgp2h1ss&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b) · AI agents build software for cash rewards</sub>
